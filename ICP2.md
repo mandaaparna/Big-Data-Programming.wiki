@@ -6,7 +6,7 @@
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP2/wordcount.PNG?raw=true)
 **Output:**
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP2/output.PNG?raw=true)
-2.Counting the frequency of words in the given text file that starts with the letter 'a'
+<br>2.Counting the frequency of words in the given text file that starts with the letter 'a'
 **Code:**
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP2/wordcount1.PNG?raw=true)
 **Output:**
