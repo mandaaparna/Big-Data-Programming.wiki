@@ -10,7 +10,7 @@
 <br>**Code:**
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP2/wordcount1.PNG?raw=true)
 <br>**Output:**
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP2/output3.PNG?raw=true)
+<br>![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP2/output3.PNG?raw=true)
 <br>**Configurations:**
 Right click on project ,select “Properties”, Click on  ” Java Build Path”.
 Click on Add External Jars, add all jars in File System > usr > lib > hadoop
