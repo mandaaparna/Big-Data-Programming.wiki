@@ -13,8 +13,8 @@
 
 **Output:**
 
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/2.PNG?raw=true)<br>
-2. Create a Map-Reduce Program to perform the task of parallel BFS.
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/2.PNG?raw=true)<br><br>
+   2. Create a Map-Reduce Program to perform the task of parallel BFS.
 
 **Features:** 
 
