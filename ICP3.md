@@ -16,6 +16,20 @@
 **Output:**
 
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/2.PNG?raw=true)
+2. Create a Map-Reduce Program to perform the task of parallel BFS.
+
+**Features:** 
+
+** hadoop command: **
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
+
+**Input:**
+
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/3.PNG?raw=true)
+
+**Output:**
+
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/4.PNG?raw=true)
 
 **Configurations:**
 1. create the project and add the JAR files to it using the following steps:
