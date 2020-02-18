@@ -10,13 +10,11 @@
 
 **Input:**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP3/Screenshots/M%20Input.PNG)
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP3/Screenshots/N%20input.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/1.PNG?raw=true)
 
 **Output:**
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/ICP3/Screenshots/Output.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/2.PNG?raw=true)
 
 **Configurations:**
 1. create the project and add the JAR files to it using the following steps:
