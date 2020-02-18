@@ -6,7 +6,8 @@
 
 **Features:** 
 
-1. Two input files are passed separately and retrieved using command " hadoop jar /home/cloudera/IdeaProjects/MatrixMultiplication/out/artifacts/MatrixMultiplication_jar/MatrixMultiplication.jar/ MatrixMultiplication /ICP3/input/* /ICP3/output2/
+1. hadoop command 
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
 
 **Input:**
 
