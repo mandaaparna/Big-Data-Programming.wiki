@@ -19,7 +19,7 @@
 **Features:** 
 
 **hadoop command:**
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/6.PNG?raw=true)
 
 **Input:**
 
