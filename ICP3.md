@@ -6,7 +6,7 @@
 
 **Features:** 
 
-1. hadoop command 
+** hadoop command: **
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
 
 **Input:**
