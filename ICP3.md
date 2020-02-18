@@ -1,12 +1,10 @@
 **In Class programming:** 3
 
-**Problem Statements:**
-
 1. Create a Map-Reduce Program to perform the task of matrix multiplication.
 
 **Features:** 
 
-** hadoop command: **
+**hadoop command:**
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
 
 **Input:**
@@ -20,7 +18,7 @@
 
 **Features:** 
 
-** hadoop command: **
+**hadoop command:**
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
 
 **Input:**
