@@ -2,7 +2,9 @@
 
 ***
 ## Task 1<br>
-Query 1<br>
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP4/output_images/3.PNG?raw=true)<br>
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP4/output_images/2.PNG?raw=true)<br>
+**Query 1**<br>
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP4/output_images/1.PNG?raw=true)<br>
 Query 2<br>
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP4/output_images/2.PNG?raw=true)<br>
