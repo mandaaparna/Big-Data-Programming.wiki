@@ -24,3 +24,9 @@
 **5.Display employees’ names, salary and manager values of those employees whose salary is 45000 from EMP table using SELECT statement.**<br>
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP7/output/10.PNG?raw=true)<br>
 
+### Configurations:
+1.Check and install if not available - Java,Python.
+2.Download Apache Cassandra.
+3.Set JAVA_HOME, CASSANDRA_HOME environment variable values.
+4.Run the cassandra.bat file in cmd in cassandra bin folder.
+5.Execute command cqlsh in cmd in cassandra bin folder.
