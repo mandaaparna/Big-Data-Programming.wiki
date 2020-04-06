@@ -20,26 +20,24 @@
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/transformations.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/input1.PNG)
-
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/2.jpeg?raw=true)
+
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/3.jpeg?raw=true)
 
 **Actions:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/actions.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output-2.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/1.jpeg?raw=true)
 
 
 **Secondary_Sort:**
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/secondarysort-1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/secondarysort-2.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/4.jpeg?raw=true)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output3.1.PNG)
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output3.2.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/5.jpeg?raw=true)
 
 **Configurations:**
 
