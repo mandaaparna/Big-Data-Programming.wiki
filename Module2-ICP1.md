@@ -22,7 +22,7 @@
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/input1.PNG)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/output1.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/2.jpeg?raw=true)
 
 **Actions:**
 
