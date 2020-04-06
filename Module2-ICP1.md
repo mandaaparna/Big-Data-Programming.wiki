@@ -47,11 +47,7 @@
 
 3. Set path in the environment variables.
 
-**Limitations:**
 
-1. No support for real-time processing
-
-2. Problem with small file, no dedicated File management system, Expensive
 
 
 
