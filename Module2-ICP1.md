@@ -35,9 +35,9 @@
 
 ![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP1/screenshots/secondarysort-1.PNG)
 
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/4.jpeg?raw=true)
-
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/5.jpeg?raw=true)
+
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/ICP1/opscshots/4.jpeg?raw=true)
 
 **Configurations:**
 
