@@ -14,19 +14,13 @@
 
 *Output:*
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/1.1.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP2/output/1.jpeg?raw=true)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/1.2.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP2/output/3.jpeg?raw=true)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/1.3.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP2/output/2.jpeg?raw=true)
 
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/2.1.PNG)
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/2.2.PNG)
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/2.3.PNG)
-
-![](https://raw.githubusercontent.com/rahuldhar123/Big-Data-Programming/master/Module2/ICP2/ICP2-spark/screensho/2.4.PNG)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP2/output/4.jpeg?raw=true)
 
 *Configurations:*
 
