@@ -37,7 +37,7 @@
 
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP4/output/9.PNG?raw=true)
 
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP4/output/10.jpeg?raw=true)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP4/output/11.jpeg?raw=true)
 
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP4/output/3.PNG?raw=true)
 
@@ -46,7 +46,7 @@
 
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP4/output/8.PNG?raw=true)
 
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP4/output/11.jpeg?raw=true)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP4/output/10.jpeg?raw=true)
 
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP4/output/4.PNG?raw=true)
 
