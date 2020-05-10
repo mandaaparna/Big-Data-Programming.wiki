@@ -4,12 +4,12 @@
 
 ### **a.Naïve Bayes**
 **Input Data**<br>
-https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP7/documentation/1.PNG?raw=true
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP7/documentation/1.PNG?raw=true)
 **Code**<br>
-https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP7/documentation/8.PNG?raw=true
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP7/documentation/8.PNG?raw=true)
 **Output**<br>
-https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP7/documentation/9.PNG?raw=true
-https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP7/documentation/10.PNG?raw=true
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP7/documentation/9.PNG?raw=true)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/Module2/M2ICP7/documentation/10.PNG?raw=true)
 
 
 ### **b.Decision Tree**
